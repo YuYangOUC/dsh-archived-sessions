@@ -1,0 +1,4 @@
+# dsh-archived-sessions bundle patch: mount into the profile.
+- insert:
+    - id: dsh-archived-sessions
+      name: 'dsh-archived-sessions'
