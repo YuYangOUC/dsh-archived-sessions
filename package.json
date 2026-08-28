@@ -1,5 +1,5 @@
 {
-  "name": "dsh-archived-sessions",
+  "name": "@yuyangouc/dsh-archived-sessions",
   "version": "0.1.0",
   "description": "管理已归档会话：可视化面板（设置页）列出已归档会话并支持恢复/永久删除，同时提供模型工具。",
   "type": "module",
